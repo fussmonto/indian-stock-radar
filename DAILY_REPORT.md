@@ -1,108 +1,108 @@
-# Daily NSE Report (09 Dec 2026 • 03:27 IST)
-**NIFTY 50:** 25921.2 (0.87%)
+# Daily NSE Report (09 Dec 2026 • 21:59 IST)
+**NIFTY 50:** 25963.35 (0.11%)
 
 ## Watchlist Setups
 | Symbol | LTP (₹) | Chg % | Mode | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :--- | ---: | ---: | :---: | :--- | ---: | ---: | :--- |
-| **SUZLON** | ₹34.85 | -0.99% | CNC | ₹33.8 – ₹36.7 | ₹37.41 | ₹32.76 | Oversold Dip Accumulation Zone |
-| **NHPC** | ₹78.99 | 0.82% | CNC | ₹75.01 – ₹79.38 | ₹83.73 | ₹73.73 | Bullish Trend Continuation |
-| **SJVN** | ₹54.4 | 0.54% | CNC | ₹52.77 – ₹55.36 | ₹57.66 | ₹51.14 | Oversold Dip Accumulation Zone |
-| **MAHABANK** | ₹98.9 | -1.09% | INTRADAY | ₹92.13 – ₹99.39 | ₹104.83 | ₹92.4 | Bullish Trend Continuation |
-| **IRB** | ₹16.7 | -0.42% | CNC | ₹16.2 – ₹17.31 | ₹18.22 | ₹15.7 | Oversold Dip Accumulation Zone |
-| **YESBANK** | ₹17.51 | -0.51% | INTRADAY | ₹16.98 – ₹17.67 | ₹18.56 | ₹16.46 | Oversold Dip Accumulation Zone |
-| **HDFCBANK** | ₹869.0 | 0.8% | INTRADAY | ₹804.8 – ₹873.34 | ₹921.14 | ₹801.84 | Bullish Trend Continuation |
-| **RELIANCE** | ₹1339.0 | -0.19% | CNC | ₹1298.83 – ₹1346.65 | ₹1419.34 | ₹1258.66 | Consolidation • Watch EMA20 |
-| **JPPOWER** | ₹12.99 | -0.76% | CNC | ₹12.6 – ₹13.41 | ₹13.77 | ₹12.21 | Oversold Dip Accumulation Zone |
-| **CUPID** | ₹453.75 | 3.15% | CNC | ₹381.37 – ₹456.02 | ₹480.98 | ₹352.38 | Bullish Trend Continuation |
+| **SUZLON** | ₹34.52 | -1.03% | CNC | ₹33.48 – ₹36.37 | ₹37.15 | ₹32.45 | Oversold Dip Accumulation Zone |
+| **NHPC** | ₹78.28 | -1.66% | CNC | ₹75.28 – ₹78.67 | ₹82.98 | ₹73.58 | Bullish Trend Continuation |
+| **SJVN** | ₹54.08 | 0.48% | CNC | ₹52.46 – ₹55.16 | ₹57.32 | ₹50.84 | Consolidation • Watch EMA20 |
+| **MAHABANK** | ₹105.7 | 5.57% | INTRADAY | ₹93.55 – ₹106.23 | ₹112.04 | ₹92.4 | Volume Breakout • Above EMA20 |
+| **IRB** | ₹16.48 | -1.55% | CNC | ₹15.99 – ₹17.2 | ₹17.6 | ₹15.49 | Oversold Dip Accumulation Zone |
+| **YESBANK** | ₹18.29 | 3.16% | INTRADAY | ₹17.13 – ₹18.38 | ₹19.39 | ₹16.78 | Volume Breakout • Above EMA20 |
+| **HDFCBANK** | ₹866.5 | -0.51% | INTRADAY | ₹811.64 – ₹870.83 | ₹918.49 | ₹814.51 | Bullish Trend Continuation |
+| **RELIANCE** | ₹1324.9 | -0.17% | CNC | ₹1285.15 – ₹1344.1 | ₹1404.39 | ₹1245.41 | Oversold Dip Accumulation Zone |
+| **JPPOWER** | ₹12.79 | -1.08% | CNC | ₹12.41 – ₹13.32 | ₹13.56 | ₹12.02 | Oversold Dip Accumulation Zone |
+| **CUPID** | ₹469.5 | 5.86% | CNC | ₹392.63 – ₹471.85 | ₹497.67 | ₹360.51 | Volume Breakout • Above EMA20 |
 
 ## Top Picks by Price Range (Up to ₹1,000)
 ### Below ₹100
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **MWL** | ₹41.07 | ₹39.84 – ₹41.9 | ₹45.8 | ₹38.61 | Consolidation • Watch EMA20 |
-| 2 | **BEARDSELL** | ₹26.42 | ₹25.63 – ₹26.64 | ₹28.95 | ₹24.62 | Oversold Dip Accumulation Zone |
-| 3 | **FEDDERSHOL** | ₹53.15 | ₹51.56 – ₹55.78 | ₹58.91 | ₹49.96 | Consolidation • Watch EMA20 |
-| 4 | **SINGERIND** | ₹85.08 | ₹82.53 – ₹87.04 | ₹94.11 | ₹79.98 | Consolidation • Watch EMA20 |
-| 5 | **PAISALO** | ₹72.63 | ₹70.45 – ₹74.86 | ₹76.99 | ₹68.27 | Oversold Dip Accumulation Zone |
+| 1 | **KAMDHENU** | ₹37.34 | ₹36.22 – ₹37.61 | ₹39.58 | ₹35.1 | Consolidation • Watch EMA20 |
+| 2 | **MWL** | ₹41.15 | ₹39.92 – ₹41.79 | ₹45.8 | ₹38.68 | Consolidation • Watch EMA20 |
+| 3 | **MSUMI** | ₹40.74 | ₹39.16 – ₹40.94 | ₹43.18 | ₹38.3 | Bullish Trend Continuation |
+| 4 | **KCPSUGIND** | ₹27.5 | ₹26.05 – ₹27.64 | ₹29.15 | ₹25.41 | Bullish Trend Continuation |
+| 5 | **PANORAMA** | ₹57.77 | ₹55.09 – ₹58.06 | ₹61.7 | ₹52.2 | Volume Breakout • Above EMA20 |
 
 ### ₹101 – ₹200
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **UNIVASTU** | ₹139.11 | ₹134.94 – ₹141.92 | ₹153.8 | ₹130.76 | Oversold Dip Accumulation Zone |
-| 2 | **IOC** | ₹145.0 | ₹138.81 – ₹145.72 | ₹153.7 | ₹136.3 | Bullish Trend Continuation |
-| 3 | **ADANIPOWER** | ₹197.76 | ₹191.83 – ₹202.77 | ₹216.16 | ₹185.89 | Oversold Dip Accumulation Zone |
-| 4 | **MBAPL** | ₹194.72 | ₹186.47 – ₹195.69 | ₹206.4 | ₹183.04 | Bullish Trend Continuation |
-| 5 | **LEMONTREE** | ₹125.07 | ₹119.09 – ₹125.7 | ₹132.57 | ₹117.57 | Bullish Trend Continuation |
+| 1 | **UNIVASTU** | ₹139.95 | ₹135.75 – ₹141.94 | ₹148.35 | ₹131.33 | Oversold Dip Accumulation Zone |
+| 2 | **JAYBARMARU** | ₹125.38 | ₹121.62 – ₹129.1 | ₹138.36 | ₹117.86 | Consolidation • Watch EMA20 |
+| 3 | **ROLEXRINGS** | ₹198.78 | ₹186.55 – ₹199.77 | ₹210.71 | ₹179.32 | Bullish Trend Continuation |
+| 4 | **LEMONTREE** | ₹123.17 | ₹119.18 – ₹123.79 | ₹130.56 | ₹115.78 | Bullish Trend Continuation |
+| 5 | **HFCL** | ₹181.34 | ₹175.9 – ₹188.09 | ₹192.22 | ₹156.19 | Oversold Dip Accumulation Zone |
 
 ### ₹201 – ₹300
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **UNIONBANK** | ₹212.2 | ₹199.93 – ₹213.26 | ₹224.93 | ₹199.47 | Bullish Trend Continuation |
-| 2 | **LOTUSDEV** | ₹230.26 | ₹223.29 – ₹231.41 | ₹244.08 | ₹209.51 | Bullish Trend Continuation |
-| 3 | **SHRINGARMS** | ₹278.6 | ₹262.43 – ₹279.99 | ₹300.0 | ₹226.11 | Bullish Trend Continuation |
-| 4 | **FSL** | ₹297.15 | ₹277.13 – ₹298.64 | ₹314.98 | ₹267.92 | Bullish Trend Continuation |
-| 5 | **ARHAM** | ₹212.16 | ₹205.8 – ₹214.34 | ₹225.99 | ₹199.43 | Consolidation • Watch EMA20 |
+| 1 | **LOTUSDEV** | ₹223.43 | ₹216.73 – ₹230.33 | ₹237.0 | ₹209.51 | Oversold Dip Accumulation Zone |
+| 2 | **SHRINGARMS** | ₹259.75 | ₹251.96 – ₹271.68 | ₹300.0 | ₹232.95 | Consolidation • Watch EMA20 |
+| 3 | **UNIONBANK** | ₹211.0 | ₹200.89 – ₹212.05 | ₹223.66 | ₹198.34 | Bullish Trend Continuation |
+| 4 | **SATIN** | ₹244.24 | ₹236.91 – ₹246.49 | ₹262.89 | ₹224.57 | Oversold Dip Accumulation Zone |
+| 5 | **MAZDA** | ₹278.15 | ₹269.81 – ₹283.36 | ₹295.9 | ₹258.27 | Consolidation • Watch EMA20 |
 
 ### ₹301 – ₹400
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **VRLLOG** | ₹336.4 | ₹315.96 – ₹338.08 | ₹356.58 | ₹308.35 | Bullish Trend Continuation |
-| 2 | **FEDERALBNK** | ₹358.5 | ₹346.02 – ₹360.29 | ₹380.01 | ₹336.97 | Bullish Trend Continuation |
-| 3 | **BSOFT** | ₹301.25 | ₹292.21 – ₹304.04 | ₹319.32 | ₹279.84 | Oversold Dip Accumulation Zone |
-| 4 | **KARAMTARA** | ₹389.15 | ₹366.39 – ₹391.1 | ₹422.5 | ₹334.01 | Bullish Trend Continuation |
-| 5 | **ENGINERSIN** | ₹302.1 | ₹290.12 – ₹303.61 | ₹320.23 | ₹282.69 | Bullish Trend Continuation |
+| 1 | **BHAGERIA** | ₹357.25 | ₹338.93 – ₹359.04 | ₹378.95 | ₹306.73 | Volume Breakout • Above EMA20 |
+| 2 | **MENONBE** | ₹336.6 | ₹320.57 – ₹338.28 | ₹374.0 | ₹280.13 | Volume Breakout • Above EMA20 |
+| 3 | **CEIGALL** | ₹383.9 | ₹368.74 – ₹385.82 | ₹406.93 | ₹351.64 | Bullish Trend Continuation |
+| 4 | **VRLLOG** | ₹321.65 | ₹312.0 – ₹326.63 | ₹346.8 | ₹302.35 | Oversold Dip Accumulation Zone |
+| 5 | **FEDERALBNK** | ₹353.6 | ₹342.99 – ₹358.4 | ₹378.05 | ₹332.38 | Consolidation • Watch EMA20 |
 
 ### ₹401 – ₹500
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **MMP** | ₹444.45 | ₹431.12 – ₹456.03 | ₹487.8 | ₹417.78 | Consolidation • Watch EMA20 |
-| 2 | **PANAMAPET** | ₹432.95 | ₹419.96 – ₹444.22 | ₹475.0 | ₹398.93 | Consolidation • Watch EMA20 |
-| 3 | **DLINKINDIA** | ₹413.8 | ₹394.2 – ₹415.87 | ₹438.63 | ₹388.97 | Volume Breakout • Above EMA20 |
-| 4 | **BLUEJET** | ₹494.25 | ₹479.42 – ₹520.55 | ₹543.0 | ₹464.59 | Oversold Dip Accumulation Zone |
-| 5 | **TALBROAUTO** | ₹411.95 | ₹390.12 – ₹414.01 | ₹436.67 | ₹372.13 | Bullish Trend Continuation |
+| 1 | **MMP** | ₹438.15 | ₹425.01 – ₹452.92 | ₹487.8 | ₹411.86 | Consolidation • Watch EMA20 |
+| 2 | **POONAWALLA** | ₹497.45 | ₹481.6 – ₹499.94 | ₹527.3 | ₹467.6 | Volume Breakout • Above EMA20 |
+| 3 | **TALBROAUTO** | ₹422.45 | ₹392.9 – ₹424.56 | ₹447.8 | ₹372.13 | Bullish Trend Continuation |
+| 4 | **DIFFNKG** | ₹452.35 | ₹422.82 – ₹454.61 | ₹479.49 | ₹414.29 | Bullish Trend Continuation |
+| 5 | **ABCAPITAL** | ₹413.8 | ₹398.28 – ₹415.87 | ₹438.63 | ₹388.97 | Bullish Trend Continuation |
 
 ### ₹501 – ₹600
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **JASH** | ₹534.1 | ₹513.94 – ₹536.77 | ₹566.15 | ₹491.61 | Bullish Trend Continuation |
-| 2 | **MATRIMONY** | ₹526.4 | ₹510.61 – ₹532.75 | ₹557.98 | ₹494.82 | Consolidation • Watch EMA20 |
-| 3 | **SOTL** | ₹594.4 | ₹576.57 – ₹615.66 | ₹630.06 | ₹540.47 | Oversold Dip Accumulation Zone |
-| 4 | **POONAWALLA** | ₹507.0 | ₹480.63 – ₹509.53 | ₹537.42 | ₹476.58 | Bullish Trend Continuation |
-| 5 | **AARTIDRUGS** | ₹511.95 | ₹472.03 – ₹514.51 | ₹542.67 | ₹468.37 | Bullish Trend Continuation |
+| 1 | **JASH** | ₹530.9 | ₹514.63 – ₹533.55 | ₹562.75 | ₹491.61 | Bullish Trend Continuation |
+| 2 | **LICHSGFIN** | ₹590.3 | ₹572.5 – ₹593.25 | ₹625.72 | ₹554.88 | Oversold Dip Accumulation Zone |
+| 3 | **ARVIND** | ₹529.65 | ₹496.31 – ₹532.3 | ₹561.43 | ₹479.3 | Volume Breakout • Above EMA20 |
+| 4 | **SOTL** | ₹588.25 | ₹570.6 – ₹612.01 | ₹623.55 | ₹542.09 | Oversold Dip Accumulation Zone |
+| 5 | **JGCHEM** | ₹515.7 | ₹500.23 – ₹532.69 | ₹546.64 | ₹477.72 | Oversold Dip Accumulation Zone |
 
 ### ₹601 – ₹700
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **ASKAUTOLTD** | ₹618.5 | ₹599.94 – ₹624.18 | ₹655.61 | ₹581.39 | Consolidation • Watch EMA20 |
-| 2 | **MINDACORP** | ₹699.35 | ₹678.37 – ₹711.98 | ₹762.0 | ₹657.39 | Consolidation • Watch EMA20 |
-| 3 | **TANLA** | ₹675.05 | ₹630.61 – ₹678.43 | ₹715.55 | ₹598.88 | Bullish Trend Continuation |
-| 4 | **WELENT** | ₹684.3 | ₹663.77 – ₹695.83 | ₹728.85 | ₹643.24 | Consolidation • Watch EMA20 |
-| 5 | **KALYANKJIL** | ₹689.0 | ₹634.85 – ₹692.44 | ₹730.34 | ₹614.64 | Bullish Trend Continuation |
+| 1 | **ASKAUTOLTD** | ₹622.45 | ₹603.1 – ₹625.56 | ₹659.8 | ₹585.1 | Bullish Trend Continuation |
+| 2 | **WELENT** | ₹683.05 | ₹662.56 – ₹694.47 | ₹728.85 | ₹642.07 | Consolidation • Watch EMA20 |
+| 3 | **TANLA** | ₹669.1 | ₹633.69 – ₹672.45 | ₹709.25 | ₹598.88 | Bullish Trend Continuation |
+| 4 | **ARVSMART** | ₹667.2 | ₹627.46 – ₹670.54 | ₹714.4 | ₹591.0 | Bullish Trend Continuation |
+| 5 | **MSTCLTD** | ₹639.6 | ₹620.41 – ₹655.6 | ₹694.0 | ₹601.22 | Oversold Dip Accumulation Zone |
 
 ### ₹701 – ₹800
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **BONFIG** | ₹799.75 | ₹752.97 – ₹803.75 | ₹871.75 | ₹751.76 | Bullish Trend Continuation |
-| 2 | **UNIPARTS** | ₹731.75 | ₹702.06 – ₹735.41 | ₹775.66 | ₹677.68 | Consolidation • Watch EMA20 |
-| 3 | **PRASOLCHEM** | ₹781.15 | ₹752.45 – ₹785.06 | ₹828.02 | ₹720.58 | Bullish Trend Continuation |
-| 4 | **CAMS** | ₹727.8 | ₹700.31 – ₹731.44 | ₹771.47 | ₹684.13 | Bullish Trend Continuation |
-| 5 | **KHAZANCHI** | ₹712.65 | ₹691.27 – ₹717.09 | ₹755.41 | ₹669.89 | Consolidation • Watch EMA20 |
+| 1 | **MINDACORP** | ₹709.55 | ₹686.78 – ₹713.1 | ₹752.12 | ₹666.98 | Bullish Trend Continuation |
+| 2 | **BANCOINDIA** | ₹700.7 | ₹663.25 – ₹704.2 | ₹742.74 | ₹658.66 | Bullish Trend Continuation |
+| 3 | **TIPSMUSIC** | ₹786.1 | ₹762.52 – ₹791.75 | ₹833.27 | ₹732.64 | Oversold Dip Accumulation Zone |
+| 4 | **MMFL** | ₹719.8 | ₹625.43 – ₹723.4 | ₹762.99 | ₹587.65 | Volume Breakout • Above EMA20 |
+| 5 | **UNIPARTS** | ₹727.1 | ₹703.09 – ₹730.74 | ₹770.73 | ₹679.7 | Consolidation • Watch EMA20 |
 
 ### ₹801 – ₹900
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **TIPSMUSIC** | ₹809.2 | ₹763.34 – ₹813.25 | ₹857.75 | ₹732.64 | Bullish Trend Continuation |
-| 2 | **PREMIERENE** | ₹820.1 | ₹795.5 – ₹840.49 | ₹869.31 | ₹770.89 | Consolidation • Watch EMA20 |
-| 3 | **COSMOFIRST** | ₹807.7 | ₹777.49 – ₹811.74 | ₹856.16 | ₹759.24 | Oversold Dip Accumulation Zone |
-| 4 | **ALLDIGI** | ₹869.8 | ₹806.92 – ₹874.15 | ₹921.99 | ₹811.2 | Volume Breakout • Above EMA20 |
-| 5 | **AKUMS** | ₹869.15 | ₹748.95 – ₹873.5 | ₹921.3 | ₹683.2 | Volume Breakout • Above EMA20 |
+| 1 | **SEJALLTD** | ₹876.0 | ₹849.72 – ₹894.8 | ₹994.15 | ₹823.44 | Consolidation • Watch EMA20 |
+| 2 | **SKYGOLD** | ₹890.55 | ₹863.83 – ₹910.94 | ₹974.6 | ₹791.94 | Consolidation • Watch EMA20 |
+| 3 | **COSMOFIRST** | ₹822.55 | ₹779.83 – ₹826.66 | ₹871.9 | ₹761.45 | Volume Breakout • Above EMA20 |
+| 4 | **GODREJCP** | ₹898.3 | ₹871.35 – ₹912.3 | ₹956.4 | ₹844.4 | Consolidation • Watch EMA20 |
+| 5 | **FRACTAL** | ₹845.5 | ₹791.86 – ₹849.73 | ₹896.23 | ₹779.04 | Volume Breakout • Above EMA20 |
 
 ### ₹901 – ₹1000
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
-| 1 | **SKYGOLD** | ₹921.8 | ₹880.46 – ₹926.41 | ₹977.11 | ₹779.33 | Bullish Trend Continuation |
-| 2 | **INDIANB** | ₹927.3 | ₹891.17 – ₹931.94 | ₹982.94 | ₹871.66 | Bullish Trend Continuation |
-| 3 | **SEJALLTD** | ₹945.15 | ₹859.6 – ₹949.88 | ₹1001.86 | ₹837.3 | Volume Breakout • Above EMA20 |
-| 4 | **TECHM** | ₹963.05 | ₹877.02 – ₹967.87 | ₹1020.83 | ₹865.32 | Volume Breakout • Above EMA20 |
-| 5 | **GODREJCP** | ₹925.0 | ₹882.52 – ₹929.62 | ₹980.5 | ₹869.5 | Bullish Trend Continuation |
+| 1 | **INDIANB** | ₹928.85 | ₹892.55 – ₹933.49 | ₹984.58 | ₹873.12 | Bullish Trend Continuation |
+| 2 | **TECHM** | ₹962.25 | ₹886.93 – ₹967.06 | ₹1019.99 | ₹873.2 | Volume Breakout • Above EMA20 |
+| 3 | **AUBANK** | ₹968.0 | ₹938.96 – ₹975.63 | ₹1026.08 | ₹909.92 | Consolidation • Watch EMA20 |
+| 4 | **WINDLAS** | ₹941.4 | ₹913.16 – ₹962.33 | ₹1002.3 | ₹884.92 | Oversold Dip Accumulation Zone |
+| 5 | **AKUMS** | ₹901.9 | ₹771.36 – ₹906.41 | ₹956.01 | ₹709.2 | Bullish Trend Continuation |
 
