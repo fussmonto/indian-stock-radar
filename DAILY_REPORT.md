@@ -1,5 +1,5 @@
-# Daily NSE Report (12 Dec 2026 • 00:53 IST)
-**NIFTY 50:** 25719.45 (-0.94%)
+# Daily NSE Report (12 Dec 2026 • 08:55 IST)
+**NIFTY 50:** 25921.8 (0.79%)
 
 ## Watchlist Setups
 | Symbol | LTP (₹) | Chg % | Mode | Buy Zone | Target 1 | Stop-Loss | Setup |
@@ -83,10 +83,10 @@
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
 | :---: | :--- | ---: | :--- | ---: | ---: | :--- |
 | 1 | **TIPSMUSIC** | ₹772.4 | ₹749.23 – ₹790.28 | ₹825.0 | ₹726.06 | Oversold Dip Accumulation Zone |
-| 2 | **BONFIG** | ₹767.45 | ₹744.43 – ₹779.24 | ₹850.0 | ₹721.4 | Oversold Dip Accumulation Zone |
-| 3 | **UNIPARTS** | ₹713.45 | ₹692.05 – ₹727.37 | ₹756.26 | ₹670.64 | Consolidation • Watch EMA20 |
-| 4 | **PRASOLCHEM** | ₹757.25 | ₹734.53 – ₹779.39 | ₹810.0 | ₹711.81 | Consolidation • Watch EMA20 |
-| 5 | **POKARNA** | ₹701.35 | ₹656.61 – ₹704.86 | ₹743.43 | ₹627.05 | Volume Breakout • Above EMA20 |
+| 2 | **UNIPARTS** | ₹713.45 | ₹692.05 – ₹727.37 | ₹756.26 | ₹670.64 | Consolidation • Watch EMA20 |
+| 3 | **PRASOLCHEM** | ₹757.25 | ₹734.53 – ₹779.39 | ₹810.0 | ₹711.81 | Consolidation • Watch EMA20 |
+| 4 | **POKARNA** | ₹701.35 | ₹656.61 – ₹704.86 | ₹743.43 | ₹627.05 | Volume Breakout • Above EMA20 |
+| 5 | **MINDACORP** | ₹709.3 | ₹686.9 – ₹712.85 | ₹751.86 | ₹666.74 | Oversold Dip Accumulation Zone |
 
 ### ₹801 – ₹900
 | # | Symbol | LTP (₹) | Buy Zone | Target 1 | Stop-Loss | Setup |
