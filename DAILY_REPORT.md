@@ -1,4 +1,4 @@
-# Daily NSE Report (24 Dec 2026 • 22:47 IST)
+# Daily NSE Report (25 Dec 2026 • 15:51 IST)
 **NIFTY 50:** 25280.4 (-0.96%)
 
 ## Watchlist Setups
