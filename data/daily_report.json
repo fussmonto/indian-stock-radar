@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_ist": "25 Dec 2026 • 15:51 IST",
+    "updated_ist": "25 Dec 2026 • 22:45 IST",
     "session": "Post-Market Close (CNC & Next-Day Prep)",
     "schedule": "08:45 AM & 03:45 PM IST (Mon–Fri)",
     "nifty50": {
@@ -1995,7 +1995,7 @@
         "target1": 449.8,
         "target2": 462.73,
         "stop_loss": 383.41,
-        "pe": 16.19,
+        "pe": 15.62,
         "roe": 25.55,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -2935,7 +2935,7 @@
         "target1": 726.15,
         "target2": 753.2,
         "stop_loss": 632.15,
-        "pe": 11.08,
+        "pe": 11.15,
         "roe": 9.59,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -3171,7 +3171,7 @@
         "target1": 877.55,
         "target2": 871.02,
         "stop_loss": 731.04,
-        "pe": 23.06,
+        "pe": 23.62,
         "roe": 33.1,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -4290,59 +4290,59 @@
   },
   "news": [
     {
-      "time": "25 Dec • 15:51 IST",
+      "time": "25 Dec • 22:45 IST",
       "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
+      "time": "25 Dec • 22:45 IST",
       "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
+      "time": "25 Dec • 22:45 IST",
       "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
       "source": "ET / Mint RSS",
       "sentiment": "Bullish",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
+      "time": "25 Dec • 22:45 IST",
       "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
-      "title": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
-      "source": "ET / Mint RSS",
-      "sentiment": "Neutral",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "25 Dec • 15:51 IST",
-      "title": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+      "time": "25 Dec • 22:45 IST",
+      "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
       "source": "ET / Mint RSS",
       "sentiment": "Bearish",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
-      "title": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+      "time": "25 Dec • 22:45 IST",
+      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "25 Dec • 15:51 IST",
-      "title": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
+      "time": "25 Dec • 22:45 IST",
+      "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "25 Dec • 22:45 IST",
+      "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
+      "source": "ET / Mint RSS",
+      "sentiment": "Bearish",
       "ticker": "NIFTY"
     }
   ],
