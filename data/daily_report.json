@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_ist": "29 Dec 2026 • 16:19 IST",
+    "updated_ist": "29 Dec 2026 • 23:34 IST",
     "session": "Post-Market Close (CNC & Next-Day Prep)",
     "schedule": "08:45 AM & 03:45 PM IST (Mon–Fri)",
     "nifty50": {
@@ -1995,7 +1995,7 @@
         "target1": 446.05,
         "target2": 471.3,
         "stop_loss": 383.41,
-        "pe": 16.37,
+        "pe": 15.91,
         "roe": 25.55,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -4290,59 +4290,59 @@
   },
   "news": [
     {
-      "time": "29 Dec • 16:19 IST",
-      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+      "time": "29 Dec • 23:34 IST",
+      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "29 Dec • 16:19 IST",
-      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+      "time": "29 Dec • 23:34 IST",
+      "title": "8 remarkable trades in global markets in 2026",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "29 Dec • 16:19 IST",
-      "title": "Alphabet Stock: Why Google parent shares are under pressure",
+      "time": "29 Dec • 23:34 IST",
+      "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "29 Dec • 16:19 IST",
-      "title": "Higher US yields, oil drag India bonds in muted trade",
+      "time": "29 Dec • 23:34 IST",
+      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+      "source": "ET / Mint RSS",
+      "sentiment": "Neutral",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "29 Dec • 23:34 IST",
+      "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+      "source": "ET / Mint RSS",
+      "sentiment": "Neutral",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "29 Dec • 23:34 IST",
+      "title": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
       "source": "ET / Mint RSS",
       "sentiment": "Bullish",
       "ticker": "NIFTY"
     },
     {
-      "time": "29 Dec • 16:19 IST",
-      "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
-      "source": "ET / Mint RSS",
-      "sentiment": "Bearish",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "29 Dec • 16:19 IST",
-      "title": "US markets: Not any AI stock, but this Covid-19 winner is 2026's best performing stock, up 661%; is more steam left?",
-      "source": "ET / Mint RSS",
-      "sentiment": "Neutral",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "29 Dec • 16:19 IST",
-      "title": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
-      "source": "ET / Mint RSS",
-      "sentiment": "Neutral",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "29 Dec • 16:19 IST",
-      "title": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
+      "time": "29 Dec • 23:34 IST",
+      "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
       "source": "ET / Mint RSS",
       "sentiment": "Bullish",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "29 Dec • 23:34 IST",
+      "title": "Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price",
+      "source": "ET / Mint RSS",
+      "sentiment": "Neutral",
       "ticker": "NIFTY"
     }
   ],
