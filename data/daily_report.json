@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_ist": "01 Jan 2027 • 16:26 IST",
+    "updated_ist": "01 Jan 2027 • 23:44 IST",
     "session": "Post-Market Close (CNC & Next-Day Prep)",
     "schedule": "08:45 AM & 03:45 PM IST (Mon–Fri)",
     "nifty50": {
@@ -1603,7 +1603,7 @@
         "target1": 599.0,
         "target2": 377.22,
         "stop_loss": 316.59,
-        "pe": 26.09,
+        "pe": 24.64,
         "roe": 0.0,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -2073,7 +2073,7 @@
         "target1": 455.06,
         "target2": 480.82,
         "stop_loss": 383.41,
-        "pe": 16.12,
+        "pe": 16.23,
         "roe": 25.55,
         "roce": 0.0,
         "div_yield": 0.0,
@@ -4290,57 +4290,57 @@
   },
   "news": [
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+      "time": "01 Jan • 23:44 IST",
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "source": "ET / Mint RSS",
+      "sentiment": "Neutral",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "01 Jan • 23:44 IST",
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
       "source": "ET / Mint RSS",
       "sentiment": "Bullish",
       "ticker": "NIFTY"
     },
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+      "time": "01 Jan • 23:44 IST",
+      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Why are Anthropic shares falling? 10 things investors need to know",
-      "source": "ET / Mint RSS",
-      "sentiment": "Bearish",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+      "time": "01 Jan • 23:44 IST",
+      "title": "US Treasury selloff drags India bonds to 2-month low",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
+      "time": "01 Jan • 23:44 IST",
+      "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details",
-      "source": "ET / Mint RSS",
-      "sentiment": "Bullish",
-      "ticker": "NIFTY"
-    },
-    {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+      "time": "01 Jan • 23:44 IST",
+      "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
     },
     {
-      "time": "01 Jan • 16:26 IST",
-      "title": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
+      "time": "01 Jan • 23:44 IST",
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise  ₹1,500 cr; key details of both issues",
+      "source": "ET / Mint RSS",
+      "sentiment": "Neutral",
+      "ticker": "NIFTY"
+    },
+    {
+      "time": "01 Jan • 23:44 IST",
+      "title": "IRCON International shares to be in focus as JV bags  ₹920 crore Gujarat Metro order; stock down 71% from peak",
       "source": "ET / Mint RSS",
       "sentiment": "Neutral",
       "ticker": "NIFTY"
